@@ -191,9 +191,9 @@ Slurm_Map <- function(
   )
 
   if (plan$collect)
-    return(Slurm_collect(sbatch(ans, wait = plan$submit, submit = plan$submit)))
+    return(Slurm_collect(sbatch(ans, wait = plan$wait, submit = plan$submit)))
   else
-    return(sbatch(ans, wait = plan$submit, submit = plan$submit))
+    return(sbatch(ans, wait = plan$wait, submit = plan$submit))
 
 }
 
